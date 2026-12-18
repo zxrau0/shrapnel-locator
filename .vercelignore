@@ -1,0 +1,7 @@
+app.py
+shrapnel_program.py
+secrets_config.py
+secrets_config_example.py
+*.csv
+supabase_setup.sql
+__pycache__
